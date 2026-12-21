@@ -3,11 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>learning js</title>
+    <title>learning frontend module</title>
+    <script src="javascript.js"></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <h1>My Website</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
     <h1>welcome</h1>
-    <script src="javascript.js"></script>
+    <h2>welcome</h2>
+    <h3>welcome</h3>
+    <h4>welcome</h4>
+  <main>
+    <div class="container">
+        <p>This is a paragraph is inside a container.</p>
+    </div>
+    <section id="home">
+        <h2>Home</h2>
+        <p>This is the home section of the website.</p>
+    </section>
+    <section id="about">
+        <h2>About</h2>
+        <p>This is the about section of the website.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>This is the contact section of the website.</p>
+    </section>
+    <div>
+        <p>A tree typically<b> has many secondary branches </b> clear of the<i>ground by the trunk,</i> which typically<u>contains woody tissue for strength,</u> and vascular<strike>tissue to carry materials from one part of the tree to another.</strike><br>For mosttrees the trunk is surrounded by a layer of bark which serves as a protective barrier. Below the ground, the roots branch and spread out widely; they serve to anchor the tree and extract 2<sup>8</sup> moisture and nutrients from the soil. Above ground, the branches divide into smaller branches and shoots.H<sub>2</sub>OThe shoots typically bear leaves, which capture light energy and convert it into sugars by photosynthesis, providing the food for the tree's growth and development.</p>
+    </div>        
+   <img src="asset\Usamljeni_jasen_-_panoramio_(cropped) (1).jpg" alt="tree image" width="100" height="100" border="10 px">
 
+   <a href="asset\Usamljeni_jasen_-_panoramio_(cropped) (1).jpg" google image></a>
+    <div>
+            <table>
+                <tr>
+                    <th>name</th>
+                    <th>marks</th>
+                    <th>subject</th>
+                </tr>
+                <tr>
+                    <td>harry</td>
+                    <td>56</td>
+                    <td>maths</td>
+                </tr>
+                <tr>
+                    <td>garry</td>
+                    <td>35</td>
+                    <td>computer</td>
+                </tr>
+                <tr>
+                    <td>sejal</td>
+                    <td>90</td>
+                    <td>history</td>
+                </tr>
+            </table>
+    </div>
+    <ol>
+        <li>breakfast</li>
+        <li>lunch</li>
+        <li>dinner</li>
+    </ol>
+    <ul>
+        <li>breakfast</li>
+        <li>lunch</li>
+        <li>dinner</li>
+    </ul>
+    <ol>
+        <li>breakfast
+        <ul>
+            <li>tea</li>
+            <li>biscuit</li>
+            <li>coffee</li>
+        </ul>
+        </li>
+    </ol>
+
+    <form>
+        <fieldset>
+            <legend>Personal Information:</legend>
+            <label for="name">name:</label>
+            <input type="text" id="fname" name="fname"><br>
+
+            <label for ="email address">email address:</label>
+            <input type="email" id="mail address"><br>
+
+            <label for="password">password:</label>
+            <input type="password" id="password" name="password"><br>
+
+            <label for="date">date:</label>
+            <input type="date" id="date" name="date"><br>
+
+            <label for="branch">branch:</label><br>
+
+            <input type="checkbox" id="branch" name="branch" value="ENTC">
+            <label for="branch">ENTC</label>
+
+            <input type="checkbox" id="branch" name="branch" value="CSE">
+            <label for="branch">CSE</label>
+            
+             <input type="checkbox" id="branch" name="branch" value="AIDS">
+             <label for="branch">AIDS:</label>
+
+            <label for="fav language">fav language:</label>
+            <select name="fav language" id="fav language">
+                <option value="java">java</option>
+                <option value="python">python</option>
+                <option value="c++">c++</option>
+            </select><br><br>
+            <center>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            <button type="button">Register</button>
+            </center>
+        </fieldset>
+    </form>
+  </main>
 </body>
 </html>
