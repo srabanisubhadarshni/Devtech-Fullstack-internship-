@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Reference - DevTech IT Solution</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML Reference Guide</h1>
+        <p>Learn basic HTML tags and their uses</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="internship.html">Internships</a> |
+        <a href="registration.html">Registration</a> |
+        <a href="student-dashboard.html">Dashboard</a> |
+        <a href="attendance.html">Attendance</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="faq.html">FAQ</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="html-reference.html">HTML Reference</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>1. Basic HTML Tags</h2>
+
+            <p><strong>html</strong> - Defines an HTML document.</p>
+            <p><strong>head</strong> - Contains document information.</p>
+            <p><strong>title</strong> - Defines the page title.</p>
+            <p><strong>body</strong> - Contains visible page content.</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>2. Heading and Paragraph Tags</h2>
+
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+
+            <p>This is an example of a paragraph.</p>
+            <p>This is another paragraph.</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>3. Text Formatting Tags</h2>
+
+            <p><b>Bold Text</b></p>
+            <p><strong>Important Text</strong></p>
+            <p><i>Italic Text</i></p>
+            <p><em>Emphasized Text</em></p>
+            <p><u>Underlined Text</u></p>
+            <p><mark>Highlighted Text</mark></p>
+            <p><small>Small Text</small></p>
+            <p><del>Deleted Text</del></p>
+            <p>H<sub>2</sub>O - Subscript</p>
+            <p>10<sup>2</sup> - Superscript</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>4. List Tags</h2>
+
+            <h3>Ordered List</h3>
+
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ol>
+
+            <h3>Unordered List</h3>
+
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>Web Development</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>5. Table Tags</h2>
+
+            <table border="1">
+
+                <caption>Sample Student Table</caption>
+
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Course</th>
+                        <th>Marks</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Rahul</td>
+                        <td>HTML</td>
+                        <td>85</td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya</td>
+                        <td>Python</td>
+                        <td>90</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Average Marks</td>
+                        <td>87.5</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>6. Link and Image Tags</h2>
+
+            <p>Example of an anchor tag:</p>
+            <a href="https://www.google.com">Visit Google</a>
+
+            <br><br>
+
+            <p>Example of an image tag:</p>
+            <img src="23 dec\assett\360_F_564316704_BQuoq1zupHSC5F58HFnmWHEOat9ASCSz.jpg"
+                alt="Sample Image">
+
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>7. Form Tags</h2>
+
+            <form>
+                <fieldset>
+                    <legend>Sample Registration Form</legend>
+
+                    <label for="studentname">Full Name:</label>
+                    <input type="text" id="studentname"
+                        name="studentname"
+                        placeholder="Enter your name">
+
+                    <br><br>
+
+                    <label for="studentemail">Email:</label>
+                    <input type="email" id="studentemail"
+                        name="studentemail"
+                        placeholder="Enter your email">
+
+                    <br><br>
+
+                    <label for="studentpassword">Password:</label>
+                    <input type="password" id="studentpassword"
+                        name="studentpassword"
+                        placeholder="Enter password">
+
+                    <br><br>
+
+                    <label for="studentphone">Phone Number:</label>
+                    <input type="tel" id="studentphone"
+                        name="studentphone"
+                        placeholder="Enter phone number">
+
+                    <br><br>
+
+                    <p>Gender:</p>
+
+                    <input type="radio" id="male"
+                        name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female"
+                        name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <br><br>
+
+                    <p>Select Skills:</p>
+
+                    <input type="checkbox" id="html"
+                        name="skills" value="HTML">
+                    <label for="html">HTML</label>
+
+                    <input type="checkbox" id="css"
+                        name="skills" value="CSS">
+                    <label for="css">CSS</label>
+
+                    <br><br>
+
+                    <label for="studentcourse">Select Course:</label>
+
+                    <select id="studentcourse" name="studentcourse">
+                        <option value="HTML">HTML</option>
+                        <option value="CSS">CSS</option>
+                        <option value="JavaScript">JavaScript</option>
+                    </select>
+
+                    <br><br>
+
+                    <label for="studentmessage">Message:</label>
+                    <br>
+
+                    <textarea id="studentmessage"
+                        name="studentmessage"
+                        placeholder="Enter your message"
+                        rows="4" cols="30"></textarea>
+
+                    <br><br>
+
+                    <input type="submit" id="submit"
+                        name="submit" value="Submit">
+
+                    <input type="reset" id="reset"
+                        name="reset" value="Reset">
+
+                </fieldset>
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>8. HTML Semantic Tags</h2>
+
+            <p><strong>&lt;header&gt;</strong> - Defines the header.</p>
+            <p><strong>&lt;nav&gt;</strong> - Defines navigation links.</p>
+            <p><strong>&lt;main&gt;</strong> - Defines main content.</p>
+            <p><strong>&lt;section&gt;</strong> - Groups related content.</p>
+            <p><strong>&lt;footer&gt;</strong> - Defines the footer.</p>
+            <p><strong>&lt;address&gt;</strong> - Defines contact information.</p>
+        </section>
+
+        <hr>
+
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 DevTech IT Solution. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
