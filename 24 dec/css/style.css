@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fa;
+    color: #333;
+}
+header, footer {
+    background: #073b66;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    color: orange;
+}
+.hero {
+    background: #168aad;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+h1, h2 {
+    margin-bottom: 15px;
+}
+section {
+    padding: 30px 20px;
+}
+.container {
+    width: 90%;
+    margin: auto;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+    background: #eaf3fa;
+}
+.btn, button {
+    background: orange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.btn:hover, button:hover {
+    background: #073b66;
+}
+.form-box {
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    background: white;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+}
+input:focus, textarea:focus {
+    border: 2px solid blue;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background: #073b66;
+    color: white;
+}
+img {
+    max-width: 100%;
+}
+.about {
+    background: white;
+    padding: 25px;
+    margin: 20px;
+}
+.team {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+footer {
+    margin-top: 20px;
+}
+.hero h1 {
+    animation: fade 2s;
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about img {
+    width: 80%;
+    display: block;
+    margin: 15px auto;
+}
+@media (max-width: 768px) {
+    nav, .team {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .form-box {
+        width: 90%;
+    }
+}

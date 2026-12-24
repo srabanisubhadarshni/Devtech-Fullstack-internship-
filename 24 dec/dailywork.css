@@ -1,0 +1,51 @@
+ body{
+    margin: auto;
+    padding: 10px;
+    background-color: bisque;
+    text-align: center;
+    line-height:1.7;
+    background-image: url("asset/Usamljeni_jasen_-_panoramio_(cropped) (1).jpg");
+    background-size: cover;
+    background-position: center;
+    }
+    
+
+h1{
+    color: whitesmoke;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+header{
+    background-color: rgb(170, 141, 108);
+    padding: 10px;
+}       
+p{
+    font-size: large;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    text-align: center;
+}
+table{
+    text-align: center;
+    display: inline;
+    border-collapse:collapse ;
+    color: whitesmoke;
+    
+}
+tr td{
+    border: 1px solid white
+
+}
+tr th{
+    border: 1px solid white;
+}
+p{
+    color: aliceblue;
+    font-size: large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h3{
+    color: aliceblue;
+
+}
+
+
